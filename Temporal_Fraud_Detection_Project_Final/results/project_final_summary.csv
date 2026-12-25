@@ -1,0 +1,2 @@
+test_transactions,fraud_cases,selected_threshold,true_positives,false_positives,true_negatives,false_negatives,precision,recall,f1_score,average_precision,roc_auc
+89466,1252,0.8039,1242,0,88214,10,1.0,0.992,0.996,1.0,1.0

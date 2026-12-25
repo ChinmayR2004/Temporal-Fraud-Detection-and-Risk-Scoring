@@ -1,0 +1,2 @@
+model,threshold,true_positives,false_positives,true_negatives,false_negatives,accuracy,precision,recall,f1,average_precision,roc_auc
+Random Forest,0.8039194760142115,1242,0,88214,10,0.9998882256946773,1.0,0.9920127795527156,0.9959903769045709,0.999969703267569,0.9999995563359536

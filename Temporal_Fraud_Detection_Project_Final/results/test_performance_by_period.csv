@@ -1,0 +1,4 @@
+period,transactions,fraud_cases,true_positives,false_negatives,recall
+Early,30523.0,556.0,548.0,8.0,0.9856115107913669
+Middle,30176.0,80.0,80.0,0.0,1.0
+Late,28767.0,616.0,614.0,2.0,0.9967532467532467

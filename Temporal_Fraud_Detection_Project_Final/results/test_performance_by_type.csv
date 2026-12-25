@@ -1,0 +1,6 @@
+type,transactions,fraud_cases,true_positives,false_positives,false_negatives,precision,recall
+CASH_IN,20713,0,0,0,0,0.0,0.0
+CASH_OUT,29152,626,618,0,8,1.0,0.987220447284345
+DEBIT,712,0,0,0,0,0.0,0.0
+PAYMENT,30062,0,0,0,0,0.0,0.0
+TRANSFER,8827,626,624,0,2,1.0,0.9968051118210862
